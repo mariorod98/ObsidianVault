@@ -23,4 +23,5 @@
 # TODO GENERAL
 Leer libro [Introduction to Machine Learning](https://learning.oreilly.com/library/view/introduction-to-machine/9781449369880/) y crear páginas acorde a los siguientes temas:
 - Cross validation (Capitulo 5)
-- 
+- Grid Search
+- Use figure 5-7 of the book
