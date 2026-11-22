@@ -25,3 +25,4 @@ Leer libro [Introduction to Machine Learning](https://learning.oreilly.com/libra
 - Cross validation (Capitulo 5)
 - Grid Search
 - Use figure 5-7 of the book
+- Pipeline (Capitulo 6)
