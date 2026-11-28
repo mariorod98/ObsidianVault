@@ -18,6 +18,8 @@
 - how to load a dataframe from a file
 
 
+
+
 # TODO SUPERVISED LEARNING
 
 # TODO GENERAL
@@ -30,7 +32,7 @@ Leer libro [Introduction to Machine Learning](https://learning.oreilly.com/libra
 
 TODO QUE ES EL COEFICIENTE DE VARIACION (O COCIENTE RESPECTO A LA MEDIA) https://es.wikipedia.org/wiki/Coeficiente_de_variaci%C3%B3n
 
-  
+  Curvas ROC y AUC [Clasificación: ROC y AUC  \|  Machine Learning  \|  Google for Developers](https://developers.google.com/machine-learning/crash-course/classification/roc-and-auc?hl=es-419)
 
 https://www.youtube.com/watch?v=efR1C6CvhmE
 
