@@ -49,3 +49,7 @@ for each algorithm
 - what are the hyperparameters used for?
 
 - what are they sensible to? outliers? scaling? noise?
+
+
+data leakage (variables agregadas en el dataset de paciente)
+Evaluación de disponibilidad en el momento del alta. Todas las variables clínicas, demográficas y administrativas del episodio se conocen al alta.  Sin embargo, los identificadores (patient_id, admission_id) no son variables clínicas y variables agregadas sobre todas las filas de un paciente (ej. total de ingresos en el dataset) filtrarían información futura (data leakage) en train.
