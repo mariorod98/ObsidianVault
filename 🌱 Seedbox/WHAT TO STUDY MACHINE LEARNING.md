@@ -26,3 +26,24 @@ Leer libro [Introduction to Machine Learning](https://learning.oreilly.com/libra
 - Grid Search
 - Use figure 5-7 of the book
 - Pipeline (Capitulo 6)
+
+
+TODO QUE ES EL COEFICIENTE DE VARIACION (O COCIENTE RESPECTO A LA MEDIA) https://es.wikipedia.org/wiki/Coeficiente_de_variaci%C3%B3n
+
+  
+
+https://www.youtube.com/watch?v=efR1C6CvhmE
+
+  
+
+tipos de curva: simetrica, asimetrica derecha, asimetric aizquierda y curtosis leptocurtica mesocurtica y platicurtica
+
+  
+
+for each algorithm
+
+- what problem do they handle well/poorly and why?
+
+- what are the hyperparameters used for?
+
+- what are they sensible to? outliers? scaling? noise?
