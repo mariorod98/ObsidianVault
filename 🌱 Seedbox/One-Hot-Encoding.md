@@ -19,7 +19,7 @@ In [[🐍 Python]], a variable can be transformed with One-Hot-Encoding either u
 ```python
 # in pandas, we use the method get_dummies. It will retrieve the dummies of all categorical variables in the DataFrame
 X_dummies = pd.get_dummies(X)
-X = X.append(X_dummies)
+X = pd.concat([X, X_dummies], axis=1)
 ```
 
 ## References
