@@ -17,6 +17,7 @@
 - how to create a dataframe from a list or np.array?
 - how to load a dataframe from a file
 
+- 2.2. Generalization, Overfitting, and Underfitting from Introduction to Machine Learning with Python
 
 
 
