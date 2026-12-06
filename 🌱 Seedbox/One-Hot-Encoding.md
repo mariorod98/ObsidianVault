@@ -16,15 +16,35 @@ It consists of creating as many new boolean features as categories are in the va
 
 In [[🐍 Python]], a variable can be transformed with One-Hot-Encoding either using `scikit-learn` or `pandas`.
 
+### With pandas
+
+> [!warning]
+> `get_dummies` treats all numerical variables as continuous features. If there is a categorical variable encoded as integers, it has to be transformed before calling the function.
+
 ```python
-# in pandas, we use the method get_dummies. It will retrieve the dummies of all categorical variables in the DataFrame
+# It will retrieve the dummies of all categorical variables in the DataFrame.
+# It treats all numerical variables as non categorical.
 X_dummies = pd.get_dummies(X)
 X = pd.concat([X, X_dummies], axis=1)
 ```
 
+### With scikit-learn
+
+> [!warning]
+> `OneHotEncoder` assumes all variables passed are categorical. You should use a [[ColumnTransformer]] to apply specific transformations to each variable.
 ```python
-encoder = OneHotEncoder(handle_unknown="ignore", sparse_output=False)
-encoder.fit(X)
+from sklearn.compose import ColumnTransformer
+from sklearn.preprocessing import StandardScaler, OneHotEncoder
+
+# we specify the numeric variables and that we want to scale them
+# we also specify the categorical variables and the OneHotEncoder transformation
+ct = ColumnTransformer(
+    [("scaling", StandardScaler(), ['age', 'hours-per-week']),
+     ("onehot", OneHotEncoder(sparse=False),
+     ['workclass', 'education', 'gender', 'occupation'])])
+     
+ct.fit(X_train)
+X_train_trans = ct.transform(X_train)
 ```
 
 ## References

@@ -13,7 +13,14 @@ For text processing:
 
 For categorical variables:
 - If the variable is a string, check the names of the categories and fix any discrepancies between them.
+- Check if an integer variable is an encoded categorical variable.
+
+
+## Data analysis
+
+## Data transformation
 - Use [[One-Hot-Encoding]] to transform the variables for algorithms that work only with numerical features.
+- [[Discretization|Discretize]] continuous variables into bins.
 
 ## References
 
