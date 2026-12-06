@@ -10,6 +10,10 @@ tags:: #state/seedling
 
 Random Forest is a bagging algorithm that uses independent [[Decision Tree]] with sampling of both data points and features.
 
+For the sampling of data points [[Bootstrap sampling]] is used to fit every Decision Tree. This way, each tree will train on a dataset of the same size as the original, missing some points and having others multiple times.
+
+For the sampling of features, this is done at each node split in each tree of the forest. For each node, the splitter draws a random subset of features without replacement and finds the best among those to perform the split.
+
 TODO WRITE ABOUT ERROR COMPUTATION AND HOW IT CAN BE USED TO DETERMINE RELEVANT VARIABLES
 
 To make a prediction, the random forests first makes a prediction for every tree. For regression, it averages the results of the final prediction. For classification, a soft voting strategy is used: all trees give a probability for each label, then these probabilities are averaged and the class with the highest average is selected.
@@ -43,7 +47,7 @@ Set of T trained decision trees
 
 ## Hyperparameters
 
-- `max_features` defines the number of features each [[Decision Tree]] is trained on. A high value makes trees more similar to each other but they are able to fit the data easily, using the most distinctive features. A low value means the trees will be quite different, but each tree will need to be very deep to be able to fit the data well.==
+- `max_features` defines the number of features each [[Decision Tree]] is trained on. A high value makes trees more similar to each other but they are able to fit the data easily, using the most distinctive features. A low value means the trees will be quite different, but each tree will need to be very deep to be able to fit the data well. 
 - `n_estimators` defines the number of trees to train.
 
 ## Examples
