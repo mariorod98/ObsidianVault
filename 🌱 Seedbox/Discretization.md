@@ -17,7 +17,7 @@ There are several heuristics to determine how the feature space should be discre
 - Clustering.
 
 ## When to discretize
-- For [[Decision Trees]], binning is generally not beneficial,as the models can learn to split up the data anywhere. They learn whatever binning is most useful for predicting on the data.
+- For [[Decision Tree]], binning is generally not beneficial,as the models can learn to split up the data anywhere. They learn whatever binning is most useful for predicting on the data.
 - Linear models can benefit from it if the particular dataset is very large and high-dimensional, but some features have nonlinear relations with the output.
 
 ## Examples

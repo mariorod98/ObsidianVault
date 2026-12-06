@@ -57,3 +57,9 @@ Evaluación de disponibilidad en el momento del alta. Todas las variables clíni
 
 
 [Medium](https://medium.com/@mikedsouza/understanding-covariate-shift-batch-normalization-0b0a4f7ba8d7)
+
+
+
+TO READ
+[A systematic approach for designing a HBM Pilot Study for Europe](https://doi.org/10.1016/j.ijheh.2013.07.004)
+[stat.berkeley.edu/\~breiman/bagging.pdf](https://www.stat.berkeley.edu/~breiman/bagging.pdf)
