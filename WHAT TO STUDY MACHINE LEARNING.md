@@ -24,6 +24,8 @@
 # TODO SUPERVISED LEARNING
 
 # TODO GENERAL
+[1.11. Ensembles: Gradient boosting, random forests, bagging, voting, stacking — scikit-learn 1.9.1 documentation](https://scikit-learn.org/stable/modules/ensemble.html)
+
 Leer libro [Introduction to Machine Learning](https://learning.oreilly.com/library/view/introduction-to-machine/9781449369880/) y crear páginas acorde a los siguientes temas:
 - Cross validation (Capitulo 5)
 - Grid Search

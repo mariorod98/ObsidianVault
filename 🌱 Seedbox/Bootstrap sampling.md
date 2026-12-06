@@ -12,6 +12,14 @@ A bootstrap sample is a technique that, for a dataset $D$ with $n$ samples, it w
 TODO why is this used?
 
 
+## Examples
+To create a bootstrap sample in python, you can use `scikit-learn` method `resample`
+
+```python
+from sklearn.utils import resample
+
+X_boot, y_boot = resample(X, y, replace=True, n_samples=len(X), random_state=42)
+```
 
 ## References
 
