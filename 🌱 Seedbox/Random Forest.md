@@ -1,10 +1,11 @@
 ---
 created: 2026-12-06
 last updated: 2026-12-06
+tags:
+- state/seedling
+- on/machine_learning
+up: 
 ---
-
-up::
-tags:: #state/seedling
 
 # Random Forest
 
@@ -21,7 +22,7 @@ To make a prediction, the random forests first makes a prediction for every tree
 Random Forest provides a feature importance, which is computed by aggregating the feature importance over the trees in the forest. It is generally more reliable than the one provided by a single tree.
 
 The main benefits of using Random Forest is that:
-- Using several models trained on different data points and features increases accuracy and reduces [[overfitting]] (a common problem with [[Decision Tree]]).
+- Using several models trained on different data points and features increases accuracy and reduces [[Overfitting]] (a common problem with [[Decision Tree]]).
 - It can measure the importance of each feature, which can be used to select the most relevant features for a task.
 - Trees can be built in parallel, speeding up the training process.
 - As it uses behaviour trees, it is robust against [[outliers]] and [[noise]]. It also works with numerical variables unscaled and categorical variables unprocessed.

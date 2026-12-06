@@ -12,6 +12,7 @@ Here you will find the [[Maps of contents|MOCs]] available in [[🪴 Tending thi
 - [[🖥️ C_C++ | 🖥️ C/C++]]
 - [[🐍 Python]]
 - [[📐Design Patterns]]
+- [[🤖 Machine Learning]]
 
 ##  Videogames Programming
 - [[⚙️Unreal Engine 4]]

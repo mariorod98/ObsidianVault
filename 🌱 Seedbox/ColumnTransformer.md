@@ -1,10 +1,12 @@
 ---
 created: 2026-12-06
 last updated: 2026-12-06
+tags:
+- state/seedling
+- on/machine_learning/preprocessing
+- on/python/library/sklearn
+up: "[[Preprocessing]]"
 ---
-
-up::
-tags:: #state/seedling
 
 # ColumnTransformer
 

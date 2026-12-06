@@ -1,10 +1,11 @@
 ---
 created: 2026-12-05
 last updated: 2026-12-05
+tags:
+- state/seedling
+- on/machine_learning
+up: "[[🤖 Machine Learning]]"
 ---
-
-up::
-tags:: #state/seedling
 
 # Feature Engineering
 
@@ -15,3 +16,4 @@ Each input comprises several attributes, known as [[Feature|features]].
 ## References
 
 ## Related notes
+[[Preprocessing]]

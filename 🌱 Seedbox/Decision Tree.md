@@ -1,10 +1,11 @@
 ---
 created: 2026-12-06
 last updated: 2026-12-06
+tags:
+- state/seedling
+- on/machine_learning
+up: "[[🤖 Machine Learning]]"
 ---
-
-up::
-tags:: #state/seedling
 
 # Decision Trees
 

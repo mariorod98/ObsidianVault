@@ -1,5 +1,7 @@
 ---
 tags: 
+- sources/books 
+- on/machine_learning
 published_on: 
 ---
 

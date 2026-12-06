@@ -1,12 +1,13 @@
 ---
 created: 2026-12-05
 last updated: 2026-12-05
+tags:
+  - state/seedling
+  - on/machine_learning/preprocessing
+up: "[[🤖 Machine Learning]]"
 ---
 
-up::
-tags:: #state/seedling
-
-# Preprocessing steps
+# Preprocessing
 
 For text processing:
 - Check white spaces at the start and end of the string.
