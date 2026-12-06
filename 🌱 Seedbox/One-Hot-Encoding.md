@@ -22,6 +22,11 @@ X_dummies = pd.get_dummies(X)
 X = pd.concat([X, X_dummies], axis=1)
 ```
 
+```python
+encoder = OneHotEncoder(handle_unknown="ignore", sparse_output=False)
+encoder.fit(X)
+```
+
 ## References
 
 [[Introduction to Machine Learning with Python - A Guide for Data Scientists]]
