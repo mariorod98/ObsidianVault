@@ -1,9 +1,10 @@
 ---
 tags: 
+- sources
 published_on: 
+author:
+URL::
 ---
 
-Author::
-URL:: 
 
 # Title
