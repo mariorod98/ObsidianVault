@@ -11,6 +11,12 @@ A DataFrame is a rectangular table of data and contains an ordered, named collec
 
 ![[Pasted image 20251122121003.png]]
 
+## Creating a DataFrame
+You can define an empty dataframe with the columns it will have:
+```python
+
+```
+
 ## Obtaining DataFrame infos
 To see a summary of the DataFrame, use the method `infos`. This prints the name and type of de index and each column.
 ```python
