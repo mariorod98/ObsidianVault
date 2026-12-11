@@ -65,3 +65,8 @@ Evaluación de disponibilidad en el momento del alta. Todas las variables clíni
 TO READ
 [A systematic approach for designing a HBM Pilot Study for Europe](https://doi.org/10.1016/j.ijheh.2013.07.004)
 [stat.berkeley.edu/\~breiman/bagging.pdf](https://www.stat.berkeley.edu/~breiman/bagging.pdf)
+
+
+## OTRAS COSAS
+- Curves in general, 
+- Bezier curves
