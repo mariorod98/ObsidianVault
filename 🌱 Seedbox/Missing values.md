@@ -37,7 +37,7 @@ For multivariate imputation, they are:
 Counting NAs with pandas
 ```python
 # returns, for each feature, the amount of NAs
-df.isnull.sum()
+df.isnull().sum()
 ```
 
 Removing missing values
