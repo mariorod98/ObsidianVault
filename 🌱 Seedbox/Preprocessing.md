@@ -19,6 +19,10 @@ For categorical variables:
 
 ## Data analysis
 
+## Data cleaning
+- Detect and resolve [[Missing values]].
+- Detect and resolve [[Duplicated observations in a dataset|duplicates]]
+
 ## Data transformation
 - Use [[One-Hot-Encoding]] to transform the variables for algorithms that work only with numerical features.
 - [[Discretization|Discretize]] continuous variables into bins.

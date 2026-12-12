@@ -1,10 +1,10 @@
 ---
 created: 2026-12-07
 last updated: 2026-12-07
-tags: 
-- state/seedling
-- on/machine_learning/preprocessing
-up: 
+tags:
+  - state/seedling
+  - on/machine_learning/preprocessing
+up: "[[Preprocessing]]"
 ---
 
 # Missing values
