@@ -9,6 +9,8 @@ up: "[[Preprocessing]]"
 
 # Scaling
 
+TODO Fill from [[Introduction to Machine Learning with Python - A Guide for Data Scientists]] 3.3.
+
 ## References
 
 ## Related notes

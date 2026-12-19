@@ -1,6 +1,6 @@
 ---
 created: 2026-12-06
-last updated: 2026-12-06
+last updated: 2026-12-19
 tags:
 - state/seedling
 - on/machine_learning
@@ -31,6 +31,9 @@ The main drawbacks are:
 - It consumes much more memory and time than simpler models. The prediction time is higher because of this. If time and memory are important in an application, it might make sense to use a linear model instead.
 - Interpreting the decisions of a Random Forest is much more difficult than interpreting the decisions of a Decision Tree.
 - It doesn't tend to perform well on very high dimensional, sparse data, such as text data. For this kind of data, linear models might be more appropriate.
+
+## When to use it?
+TODO
 
 ## Algorithm
 ```
