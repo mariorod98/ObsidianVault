@@ -1,6 +1,6 @@
 ---
 created: 2026-12-12
-last updated: 2026-12-12
+last updated: 2026-12-19
 tags: 
 - state/seedling
 up: 
@@ -32,6 +32,23 @@ df.var()
 In R, we can use the method `summary` to get a list of these measures:
 ```R
 summary(data)
+```
+
+## Categorical variables
+
+For categorical variable, we check what are the categories of the variable and how many observations represent them.
+
+If there are a lot of categories (for example > 10) where the data is not homogeneously distributed, it might be interesting to remove all categories lower than a threshold number of samples and create a category 'Other'.
+
+Categorical variables may contain categories for missing values or not specified values.
+
+### Examples
+```python
+# display all the categories of the variable
+accidents['local_authority_ons_district'].unique(9)
+
+# display the number of observations that belong to each category
+accidents['local_authority_ons_district'].value_counts().to_frame()
 ```
 
 ## Inferential statistical analysis
