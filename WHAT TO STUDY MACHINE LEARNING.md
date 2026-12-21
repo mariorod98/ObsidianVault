@@ -1,6 +1,4 @@
 # TODO UNSUPERVISED LEARNING
-- What is ARI score?
-- What is silhouette score?
 - What is the inertia score?
 - What is KMeans, what parameter it has, what pitfalls it has.
 - What is DBSCAN, how does the eps affect the results, how does it handle noise and low density? how does it discard values as noise?
