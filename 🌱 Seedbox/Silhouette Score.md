@@ -19,6 +19,8 @@ The score is computed for each data point and the range of the score is \[-1,1].
 
 The **Average Silhouette Score** can be used as a global measure of the success of the clustering. It is computing by averaging the Silhouette Score of each datapoint with the total number of data points.
 
+Notice that ==this score only measures the geometry of the clusters==. It does not provide any measurement of the meaning of the clusters or how well they represent the objective of an analysis.
+
 The main drawback of this score is that the *compactness* it measures doesn´t apply well to complex shapes.
 
 Also, with high dimensionality of data, it becomes difficult to achieve high silhouette values because of the [[Curse of dimensionality]], as the distances become more similar.
