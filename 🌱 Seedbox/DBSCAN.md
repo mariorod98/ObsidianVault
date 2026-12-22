@@ -11,6 +11,8 @@ up: "[[Clustering]]"
 
 TODO [Medium](https://medium.com/@arko_sengupta/dbscan-a-comprehensive-guide-73f236632d60)
 
+[Parameter Selection for HDBSCAN\* — hdbscan 0.8.1 documentation](https://hdbscan.readthedocs.io/en/latest/parameter_selection.html)
+
 ## References
 
 - [[Introduction to Machine Learning with Python - A Guide for Data Scientists]]
